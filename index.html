@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Botanique — Plantes Séchées & Poudres Naturelles</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="#accueil" class="logo">
+        <span class="logo-leaf">&#9752;</span>
+        <span class="logo-text">Global <em>Botanique</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#boutique">Boutique</a></li>
+        <li><a href="#apropos">À Propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Panier">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="accueil" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-badge">100% Naturel · Artisanal</span>
+      <h1>La nature<br /><em>en toute pureté</em></h1>
+      <p>Plantes séchées et poudres botaniques sélectionnées avec soin,<br />pour votre bien-être et votre cuisine.</p>
+      <a href="#boutique" class="btn btn-gold">Découvrir la boutique</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Défiler</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ATOUTS ═══════════════════════════ -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+        <h3>100% Naturel</h3>
+        <p>Aucun additif, aucun conservateur. Plantes pures à l'état brut.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-truck"></i></div>
+        <h3>Livraison rapide</h3>
+        <p>Expédition soignée sous 48h. Emballage écologique et sécurisé.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-medal"></i></div>
+        <h3>Qualité garantie</h3>
+        <p>Chaque lot est contrôlé pour vous assurer fraîcheur et pureté.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-lock"></i></div>
+        <h3>Paiement sécurisé</h3>
+        <p>Transactions 100% sécurisées via PayPal. Achetez l'esprit tranquille.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BOUTIQUE ═══════════════════════════ -->
+  <section id="boutique" class="boutique">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Notre Sélection</span>
+        <h2>La Boutique</h2>
+        <p>Des plantes du monde entier, séchées et moulues pour préserver tous leurs bienfaits.</p>
+      </div>
+
+      <!-- Filtres -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="tous">Tous</button>
+        <button class="filter-btn" data-filter="poudres">Poudres</button>
+        <button class="filter-btn" data-filter="seches">Plantes Séchées</button>
+        <button class="filter-btn" data-filter="infusions">Infusions</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Produits injectés par JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ À PROPOS ═══════════════════════════ -->
+  <section id="apropos" class="apropos">
+    <div class="container apropos-inner">
+      <div class="apropos-img">
+        <div class="apropos-img-box">
+          <div class="apropos-icon-big">&#9752;</div>
+        </div>
+        <div class="apropos-badge-float">
+          <strong>Depuis 2018</strong>
+          <span>Passion botanique</span>
+        </div>
+      </div>
+      <div class="apropos-text">
+        <span class="section-tag">Notre Histoire</span>
+        <h2>À Propos de <em>Global Botanique</em></h2>
+        <p>Née de la passion pour les plantes médicinales et aromatiques du monde entier, Global Botanique est une maison dédiée à la sélection et la distribution de plantes séchées et de poudres de qualité supérieure.</p>
+        <p>Nous travaillons directement avec des producteurs locaux et des cueilleurs responsables pour vous proposer des produits authentiques, non transformés et respectueux de la biodiversité.</p>
+        <ul class="apropos-list">
+          <li><i class="fas fa-check-circle"></i> Sourcing direct auprès des producteurs</li>
+          <li><i class="fas fa-check-circle"></i> Séchage traditionnel à basse température</li>
+          <li><i class="fas fa-check-circle"></i> Conditionnement artisanal sous vide</li>
+          <li><i class="fas fa-check-circle"></i> Zéro intermédiaire = prix juste</li>
+        </ul>
+        <a href="#boutique" class="btn btn-green">Voir les produits</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TEMOIGNAGES ═══════════════════════════ -->
+  <section class="temoignages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Avis Clients</span>
+        <h2>Ils nous font confiance</h2>
+      </div>
+      <div class="temoignages-grid">
+        <div class="temo-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"La poudre de moringa est incroyable ! Goût authentique et emballage soigné. Je recommande vivement."</p>
+          <strong>— Fatima B.</strong>
+        </div>
+        <div class="temo-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Livraison rapide, produits conformes à la description. Le thé hibiscus a un parfum exceptionnel."</p>
+          <strong>— Karim O.</strong>
+        </div>
+        <div class="temo-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <p>"Très bonne qualité, je suis client fidèle depuis 2 ans. La poudre de baobab est ma préférée."</p>
+          <strong>— Sophie M.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <span class="section-tag">Contactez-nous</span>
+        <h2>Une question ?<br /><em>On est là.</em></h2>
+        <div class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/212615990662" target="_blank">+212 615 990 662</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <a href="mailto:contact@globalbotanique.com">contact@globalbotanique.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>Disponibilité</strong>
+            <span>Lun – Sam, 9h – 18h</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" placeholder="Votre nom" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="votre@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Envoyer le message</button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Message envoyé ! Nous reviendrons vers vous rapidement.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-leaf">&#9752;</span>
+        <span class="logo-text">Global <em>Botanique</em></span>
+        <p>La nature en toute pureté.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#boutique">Boutique</a>
+        <a href="#apropos">À Propos</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Informations</h4>
+        <a href="#">Mentions légales</a>
+        <a href="#">CGV</a>
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">Livraison & Retours</a>
+      </div>
+      <div class="footer-social">
+        <h4>Suivez-nous</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/212615990662" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Global Botanique. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ BOUTON WHATSAPP FLOTTANT ═══════════════════════════ -->
+  <a href="https://wa.me/212615990662?text=Bonjour%20Global%20Botanique%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20produits."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Besoin d'aide ?</span>
+  </a>
+
+  <!-- ═══════════════════════════ PANIER (SIDEBAR) ═══════════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-basket"></i> Mon Panier</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-leaf"></i>
+        <p>Votre panier est vide.</p>
+        <a href="#boutique" class="btn btn-green btn-sm" id="continueShopping">Voir les produits</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">0,00 €</strong>
+      </div>
+      <button class="btn btn-gold btn-full" id="checkoutBtn">
+        <i class="fab fa-paypal"></i> Payer avec PayPal
+      </button>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════ MODAL CHECKOUT PAYPAL ═══════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="checkoutModal">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <i class="fab fa-paypal modal-paypal-icon"></i>
+        <h3>Paiement sécurisé</h3>
+        <p id="modalTotal">Total : 0,00 €</p>
+      </div>
+      <div class="modal-order-summary" id="modalOrderSummary"></div>
+      <div id="paypal-button-container"></div>
+      <p class="modal-secure"><i class="fas fa-lock"></i> Paiement 100% sécurisé par PayPal</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ MODAL CONFIRMATION ═══════════════════════════ -->
+  <div class="modal-overlay" id="successOverlay">
+    <div class="modal modal-success">
+      <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+      <h3>Merci pour votre commande !</h3>
+      <p>Votre paiement a été confirmé. Vous recevrez un email de confirmation sous peu.</p>
+      <button class="btn btn-gold" id="successClose">Continuer les achats</button>
+    </div>
+  </div>
+
+  <!-- PayPal SDK — remplacez YOUR_PAYPAL_CLIENT_ID par votre vrai Client ID -->
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=EUR&locale=fr_FR"></script>
+  <script src="script.js"></script>
+</body>
+</html>
